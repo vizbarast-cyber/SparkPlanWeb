@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">SparkPlan</string>
+    <string name="title_activity_main">SparkPlan</string>
+    <string name="package_name">app.sparkplan.mobile</string>
+    <string name="custom_url_scheme">app.sparkplan.mobile</string>
+    <string name="admob_app_id">ca-app-pub-1962250444538444~1510758911</string>
+</resources>
